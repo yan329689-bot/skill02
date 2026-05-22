@@ -1,5 +1,5 @@
 ---
-name: deck-speaker-notes
+name: teleprompter-deck
 description: 生成带口播备注的 HTML 幻灯片。当用户需要做 PPT、生成幻灯片、做演示文稿、录制用 PPT、口播 PPT、录制视频用的演示页时使用。即使用户只说"做几页 PPT"或"帮我生成一个演示文稿"，只要上下文涉及幻灯片或演示，都应该触发此技能。
 ---
 

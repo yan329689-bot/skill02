@@ -1,4 +1,4 @@
-# deck-speaker-notes
+# teleprompter-deck
 
 生成带口播备注的 HTML 幻灯片——专为视频录制场景设计。
 
@@ -18,7 +18,7 @@
 ## 安装
 
 ```bash
-npx skills add -g yan329689-bot/skill02@deck-speaker-notes
+npx skills add -g yan329689-bot/teleprompter-deck@teleprompter-deck
 ```
 
 ## 使用
@@ -30,7 +30,7 @@ npx skills add -g yan329689-bot/skill02@deck-speaker-notes
 ## 文件结构
 
 ```
-deck-speaker-notes/
+teleprompter-deck/
 ├── SKILL.md                  # Skill 主文件（风格规则 + 使用说明）
 ├── assets/
 │   └── template.html         # HTML 幻灯片骨架模板
