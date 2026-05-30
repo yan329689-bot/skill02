@@ -2,6 +2,8 @@
 
 生成带口播备注的 HTML 幻灯片——专为视频录制场景设计。
 
+<img width="2940" height="1838" alt="ScreenShot_2026-05-30_093406_604" src="https://github.com/user-attachments/assets/dddd57ff-d163-4510-8a98-aed48b937353" />
+
 ## 解决什么问题
 
 做视频内容时需要对着 PPT 或演示页录口播，传统做法是 PPT 和口播稿分开管理，切来切去很麻烦。这个 Skill 把两者合在一个 HTML 文件里：上半部分是口播备注（可编辑），下半部分是 16:9 幻灯片画面，录屏的时候一目了然。
